@@ -837,7 +837,7 @@ body{background:linear-gradient(#EEF2F5 0,#EEF2F5 1500px,#FBF7F0 3300px)}
 .lab h2 em{color:var(--med)}
 .lab h3{font:400 24px/1.12 var(--H);letter-spacing:-.01em}
 .lb-h{display:grid;gap:14px}
-.lb-kr{font:400 24px/1.14 var(--H);color:var(--med);margin-bottom:8px}
+.lb-kr{font:400 24px/1.14 var(--H);color:#8A4308;margin-bottom:8px}
 .lb-kr span{white-space:nowrap}
 .lb-vyb{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;margin:18px 0 0;padding:9px 12px;border:1px dashed var(--med);border-radius:14px;font-size:14px;line-height:1.2}
 .lb-vyb a{color:var(--les);padding:7px 11px;border-radius:20px;background:#fff;text-decoration:none;white-space:nowrap}
