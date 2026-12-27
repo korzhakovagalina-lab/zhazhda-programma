@@ -1302,4 +1302,8 @@ section.tr{padding:34px 0 4px}
 .pv-sch{width:max-content;grid-template-columns:46px 150px auto auto}
 .pv-t i{min-width:6px}}
 @media(min-width:1700px){.t{min-height:0}}
+@media(min-width:800px){#ned2 img{object-position:50% 20%!important}
+#ned3 img{object-position:50% 8%!important}
+#ned67 img{object-position:50% 35%!important}
+#ned8 img{object-position:50% 27%!important}}
 .nr{white-space:nowrap}
